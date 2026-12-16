@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  background-color: #fff8ed;
+  color: #30251f;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 20px 7%;
+  background-color: #30251f;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header h2 {
+  color: #ffc27a;
+}
+
+nav a {
+  margin-left: 18px;
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #ffc27a;
+}
+
+.welcome {
+  margin: 50px 7%;
+  padding: 35px;
+  background-color: #f8dfc2;
+  border-left: 8px solid #e77b32;
+}
+
+.welcome p:first-child {
+  color: #a84e1b;
+  font-weight: bold;
+}
+
+.welcome h1 {
+  max-width: 600px;
+  font-size: 42px;
+}
+
+.topics-title {
+  margin: 40px 7% 15px;
+}
+
+.topics {
+  margin: 20px 7%;
+  display: flex;
+  gap: 20px;
+}
+
+.topic-card {
+  flex: 1;
+  padding: 22px;
+  background-color: white;
+  border: 2px solid #ead7c3;
+  border-radius: 12px;
+}
+
+.topic-card h2 {
+  color: #a84e1b;
+}
+
+.topic-card a {
+  color: #a84e1b;
+  font-weight: bold;
+}
+
+footer {
+  margin-top: 50px;
+  padding: 20px 7%;
+  background-color: #30251f;
+  color: white;
+}
+
+@media (max-width: 700px) {
+  header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px 10px 5px 0;
+  }
+
+  .welcome {
+    margin: 25px 5%;
+    padding: 25px;
+  }
+
+  .welcome h1 {
+    font-size: 32px;
+  }
+
+  .topics {
+    margin: 20px 5%;
+    flex-direction: column;
+  }
+
+  .topics-title {
+    margin-left: 5%;
+  }
+}
+.about-trading {
+  margin: 35px 7%;
+  padding: 25px;
+  background-color: #f8dfc2;
+  border-radius: 12px;
+}
+
+.about-trading h2 {
+  color: #a84e1b;
+}
+
+.disclaimer {
+  padding-top: 12px;
+  border-top: 1px solid #d6b99b;
+  font-size: 14px;
+}  
+.topics {
+  flex-wrap: wrap;
+}
+
+.topic-card {
+  min-width: 220px;
+}
